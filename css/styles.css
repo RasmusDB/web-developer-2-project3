@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap");
+
+:root { --gold: #d8b866; }
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: radial-gradient(ellipse at top, #1b2440 0%, #0d1220 60%) fixed;
+}
+
+h1, #details h2 { font-family: "Cinzel", serif; color: var(--gold); }
+
+#status { min-height: 1.5em; }
+#details { top: 1rem; }
+.description { white-space: pre-line; }
+
+/* result cards */
+.item-card { cursor: pointer; transition: border-color .15s, transform .15s; }
+.item-card:hover { border-color: var(--gold); transform: translateY(-2px); }
+.item-card.selected { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+
+/* make the jQuery UI autocomplete list match the dark theme */
+.ui-autocomplete {
+  z-index: 1100; max-height: 300px; overflow-y: auto;
+  background: var(--bs-body-bg); color: var(--bs-body-color);
+  border-color: var(--bs-border-color);
+}
+.ui-menu-item-wrapper.ui-state-active {
+  background: var(--gold); color: #1a1408; border-color: transparent;
+}
