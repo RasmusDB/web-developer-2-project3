@@ -1,4 +1,4 @@
-# AJAX/API Projekti
+# JQuery+Bootstrap Projekti
 
 **Tekijä:** Rasmus Bergholm
 
