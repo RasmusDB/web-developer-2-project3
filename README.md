@@ -62,8 +62,8 @@ Pohdi työtäsi ja oppimisprosessiasi.
 
 - Canvas-materiaalit
 - Käytetty tekoälytyökalu: Claude
-  - Miten työkalua käytettiin: 
-
+  - Miten työkalua käytettiin:
+    - Suuntaa antavien kysymyksien avulla pääsin paremmin asiaan käsiksi. Videossa selitetty tarkemmin.
   ## Lisenssi
 
 Tämä projekti on lisensoitu MIT-lisenssillä.
